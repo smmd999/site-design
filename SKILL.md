@@ -7,6 +7,8 @@ description: Learn an existing website, then design and build new pages for it t
 
 The user gives a site once. You learn it properly, then every new page needs only a short prompt saying what the page is for. The user shouldn't have to give any design direction.
 
+The images in `examples/` are for people reading the repo. Never use them as design references.
+
 There are two jobs. Look in `site-profile/` at the project root to see which one you are on.
 
 - **No finished profile for the site:** do job 1. [LEARN.md](LEARN.md) has every step.

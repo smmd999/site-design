@@ -2,7 +2,35 @@
 
 Give your AI agent a website once. It learns how the site looks, reads and moves, then designs new pages that look like the site's own team made them.
 
-It works with Codex, Claude Code, Cursor and any other agent that supports skills. It's a few text files and one small script that captures the site. No brand's images, fonts or pages are included, because the agent collects those from your own site.
+It works with Codex, Claude Code, Cursor and any other agent that supports skills. The skill is a few text files and one small script. It collects the images, fonts and styles it needs from your own site.
+
+## Examples
+
+Each page came from the prompt shown above it. These are unofficial concepts for made-up products. They aren't made or endorsed by Notion, Raycast or Nothing.
+
+### Notion Goals
+
+> Use the site-design skill to study https://www.notion.com/ and build a marketing page in its style for Notion Goals, a fictional feature linking team goals to project progress.
+
+<img src="examples/notion-goals/top.jpg" alt="Top of the Notion Goals concept page" width="100%">
+
+[See the full page](examples/notion-goals/full-page.jpg)
+
+### Raycast Workflows
+
+> Use the site-design skill to study https://www.raycast.com/ and build a marketing page in its style for Raycast Workflows, a fictional feature that lets users chain commands, automate repetitive tasks, and orchestrate actions across their favorite apps.
+
+<img src="examples/raycast-workflows/top.jpg" alt="Top of the Raycast Workflows concept page" width="100%">
+
+[See the full page](examples/raycast-workflows/full-page.jpg)
+
+### Nothing Note (1)
+
+> Use the site-design skill to study https://nothing.tech/ and build a marketing page in its style for Nothing Note (1), a fictional pocket-sized voice recorder that captures thoughts, transcribes conversations, and organizes ideas using on-device AI.
+
+<img src="examples/nothing-note/top.jpg" alt="Top of the Nothing Note (1) concept page" width="100%">
+
+[See the full page](examples/nothing-note/full-page.jpg)
 
 ## Install
 
@@ -61,3 +89,5 @@ Only use it on a site you own or have permission to work on. It follows the site
 - For 3D only: Blender with [MCP for Blender](https://github.com/ahujasid/mcp-for-blender)
 
 The first run installs one small package, `playwright-core`. Learning a site takes a while. Three test sites used about 20 MB each, and bigger ones will use more.
+
+Want me to adapt this workflow to your own site? [See my work](https://sarmad.design).
