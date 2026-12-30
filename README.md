@@ -4,6 +4,8 @@ Give your AI agent a website once. It learns how the site looks, reads and moves
 
 It works with Codex, Claude Code, Cursor and any other agent that supports skills. The skill is a few text files and one small script. It collects the images, fonts and styles it needs from your own site.
 
+[See a runnable example of a component check](https://github.com/smmd999/smmd999/tree/main/example) · [Hire me to adapt the workflow](https://sarmad.design/machine/#services)
+
 ## Examples
 
 Each page came from the prompt shown above it. These are unofficial concepts for made-up products. They aren't made or endorsed by Notion, Raycast or Nothing.
@@ -90,4 +92,8 @@ Only use it on a site you own or have permission to work on. It follows the site
 
 The first run installs one small package, `playwright-core`. Learning a site takes a while. Three test sites used about 20 MB each, and bigger ones will use more.
 
-Want me to adapt this workflow to your own site? [See my work](https://sarmad.design).
+### Work with Sarmad
+
+See a related [agent walkthrough for Premier Impact Awards](https://sarmad.design/premier-impact/#agent), from an existing brand to a new invitation page.
+
+I’m [Sarmad A](https://github.com/smmd999), an independent design engineer in Toronto. I redesign startup products, ship the changes in your repository and set up design systems for your team and coding agents. [Services and pricing](https://sarmad.design/machine/#services) · [Free video audit](https://sarmad.design/audit/)
